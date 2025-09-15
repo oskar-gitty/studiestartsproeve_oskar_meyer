@@ -1,0 +1,131 @@
+/* Generelle og sideovergribende CSS regler + struktur, padding grids osv*/
+@media (width >= 800px) {
+  main {
+    max-width: 800px;
+    margin: 2em auto;
+    padding: 2em;
+    border: #000 solid 3px;
+  }
+  nav ul {
+    list-style-type: none;
+    padding: 1em;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+  }
+  .grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2em;
+  }
+  .grid_2-1 h2 {
+    grid-column: span 2;
+  }
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2em;
+  }
+  .grid_1-1 h2 {
+    grid-column: span 2;
+  }
+  dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+  }
+  dd:nth-of-type(1) {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+  dd:nth-of-type(3) {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+  }
+  footer {
+    display: flex;
+    justify-content: center;
+    font-family: "Mono";
+  }
+
+  .grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    gap: 2em;
+  }
+  .mac {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 2em;
+    border: #000 solid 3px;
+    padding: 2em;
+    margin: 2em 0;
+  }
+  .tablet {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 2em;
+    border: #000 solid 3px;
+    padding: 2em;
+  }
+  .windows {
+    padding: 2em;
+    gap: 2em;
+    border: #000 solid 3px;
+  }
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2em;
+  }
+  .flex_col {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .order_-1 {
+    order: -1;
+  }
+  .galleri_intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 2em;
+  }
+  .p_width {
+    max-width: 65ch;
+  }
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 2em;
+  }
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2em;
+  }
+  .grid_1-1-1-1 > :nth-child(1) {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+  .grid_1-1-1-1 > :nth-child(2) {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+  .grid_1-1-1-1 > :nth-child(3) {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+  .grid_1-1-1-1 > :nth-child(4) {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+  .grid_1-1-1-1 > :nth-child(5) {
+    grid-column: span 3;
+    grid-row: span 1;
+  }
+}
+.gridforce_1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
